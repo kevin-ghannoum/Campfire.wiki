@@ -1,0 +1,5 @@
+For the first sprint, each team member contributed to creating his own branch and modifying the README file for the purpose of practicing Git commits, pushing, pulling and Pull requests.
+
+You can find a breakdown of each team member's work below :
+
+Pascal: Added technologies part to the README.
