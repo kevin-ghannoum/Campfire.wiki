@@ -21,11 +21,14 @@ Discussion: Each member installed Python, Anaconda and the necessary libraries o
 <br/>
 Tasks: 
 * Install Python, Anaconda and Django (Kevin Ghannoum, Ahmed Haffoudah, Pascal Demerdjian, Badr Saidi, Omar Salahddine)
+* Code upload a picture feature (Omar Salahddine)
+* Code the feed aspect of the demo (Kevin Ghannoum, Pascal Demerdjian, Omar Salahddine)
+* Code the comments feature (Ahmed Haffoudah, Badr Saidi)
 
 ### Meeting 3
 
 Date: February 12, 2020 Time: 11:30pm - 5:20pm <br/>
 Location: Hall Building, Concordia - 9th floor <br/>
-Topics: <br/>
+Topics: Disc<br/>
 Discussion: <br/>
 Tasks: 
