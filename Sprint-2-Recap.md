@@ -10,7 +10,7 @@ Topics: Demo structure <br/>
 Discussion: Our team discussed how the demo will be constructed and what aspects/features it will contain. <br/> <br/>
 Tasks: 
 * Setting up Django and implementing the gitignore file (Pascal Demerdjian)
-* Learning how to use Django (Kevin Ghannoum, Ahmed Haffoudah, Pascal Demerdjian, Badr Saidi, Omar Salahddine)
+* Learning how to use Django but reading documentation and watching Youtube tutorials such as https://www.youtube.com/watch?v=_uQrJ0TkZlc (Kevin Ghannoum, Ahmed Haffoudah, Pascal Demerdjian, Badr Saidi, Omar Salahddine)
 
 ### Meeting 2
 
