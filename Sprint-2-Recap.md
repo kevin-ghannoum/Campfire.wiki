@@ -29,6 +29,6 @@ Tasks:
 
 Date: February 12, 2020 Time: 11:30pm - 5:20pm <br/>
 Location: Hall Building, Concordia - 9th floor <br/>
-Topics: Disc<br/>
+Topics: Coordination on code<br/>
 Discussion: <br/>
 Tasks: 
