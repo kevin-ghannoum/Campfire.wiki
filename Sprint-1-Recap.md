@@ -7,8 +7,6 @@ For the first sprint, each team member contributed to creating his own branch an
 * Ahmed: Added Objective to the README
 * Kevin: Created the Repo and the description part of the README
 <br/>
-# Meetings for this sprint
-<br/>
 ## Meeting 1
 Date: January 24, 2020
 Time: 1:00pm - 2:00pm<br/>
