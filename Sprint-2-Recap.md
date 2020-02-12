@@ -5,7 +5,7 @@ For the second sprint, our team has to provide a demo version of the application
 ### Meeting 1
 
 Date: February 5, 2020 Time: 11:30am - 2:30pm <br/>
-Location: Hall Building, Concordia - 9th floor <br/>
+Location: Hall Building, Concordia - 7th floor <br/>
 Topics: Demo structure <br/>
 Discussion: Our team discussed how the demo will be constructed and what aspects/features it will contain. <br/> <br/>
 Tasks: 
@@ -28,7 +28,7 @@ Tasks:
 ### Meeting 3
 
 Date: February 12, 2020 Time: 11:30pm - 5:20pm <br/>
-Location: Hall Building, Concordia - 9th floor <br/>
+Location: Hall Building, Concordia - 7th floor <br/>
 Topics: Coordination on code<br/>
 Discussion: <br/>
 Tasks: 
