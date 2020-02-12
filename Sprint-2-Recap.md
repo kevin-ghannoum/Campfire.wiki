@@ -7,16 +7,20 @@ For the second sprint, our team has to provide a demo version of the application
 Date: February 5, 2020 Time: 11:30am - 2:30pm <br/>
 Location: Hall Building, Concordia - 9th floor <br/>
 Topics: Demo structure <br/>
-Discussion: Our team discussed how the demo will be constructed and what aspects/features it will contain <br/>
+Discussion: Our team discussed how the demo will be constructed and what aspects/features it will contain. <br/> <br/>
 Tasks: 
+* Setting up Django and implementing the gitignore file (Pascal Demerdjian)
+* Learning how to use Django (Kevin Ghannoum, Ahmed Haffoudah, Pascal Demerdjian, Badr Saidi, Omar Salahddine)
 
 ### Meeting 2
 
 Date: February 8, 2020 Time: 1:30pm - 4:00pm <br/>
 Location: Remotely using Google Hangouts <br/>
 Topics: Setting members machines <br/>
-Discussion: Each member installed Python, Anaconda and the necessary libraries on their personal machine. Also, each member did some self-education about Django which we discussed together later <br/>
-Tasks: Install Python, Anaconda and Django (Kevin Ghannoum, Ahmed Haffoudah, Pascal Demerdjian, Badr Saidi, Omar Salahddine)
+Discussion: Each member installed Python, Anaconda and the necessary libraries on their personal machine. Also, we discussed our Django knowledge that we acquired during the week <br/>
+<br/>
+Tasks: 
+* Install Python, Anaconda and Django (Kevin Ghannoum, Ahmed Haffoudah, Pascal Demerdjian, Badr Saidi, Omar Salahddine)
 
 ### Meeting 3
 
