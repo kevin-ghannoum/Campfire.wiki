@@ -25,20 +25,20 @@ Tasks:
 * Create upload view in django (Pascal Demerdjian)
 * Create feed view in django. (Kevin Ghannoum)
 * Create comment model in django (Ahmed Haffoudah)
-* Create comment view (Badr Saidi)
+* Create comment view in django (Badr Saidi)
 
 ### Meeting 3
 
 Date: February 12, 2020 Time: 11:30pm - 5:20pm <br/>
 Location: Hall Building, Concordia - 7th floor <br/>
 Topics: Coordination on code<br/>
-Discussion: <br/>
+Discussion: Our team coordinated on each member <br/>
+<br/>
 Tasks: 
 
 ### Meeting 4
 
 Date: February 13, 2020 Time: 3:00pm - 7:00pm <br/>
 Location: Hall Building, Concordia - 10th floor <br/>
-Topics: Coordination on code<br/>
-Discussion: <br/>
-Tasks: 
+Topics: Code test<br/>
+Discussion: Our team combined everyone's part of code into one and tested the functionality of the demo <br/>
