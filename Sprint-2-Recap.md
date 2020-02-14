@@ -34,3 +34,11 @@ Location: Hall Building, Concordia - 7th floor <br/>
 Topics: Coordination on code<br/>
 Discussion: <br/>
 Tasks: 
+
+### Meeting 4
+
+Date: February 13, 2020 Time: 3:00pm - 7:00pm <br/>
+Location: Hall Building, Concordia - 10th floor <br/>
+Topics: Coordination on code<br/>
+Discussion: <br/>
+Tasks: 
