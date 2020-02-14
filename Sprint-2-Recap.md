@@ -21,9 +21,11 @@ Discussion: Each member installed Python, Anaconda and the necessary libraries o
 <br/>
 Tasks: 
 * Install Python, Anaconda and Django (Kevin Ghannoum, Ahmed Haffoudah, Pascal Demerdjian, Badr Saidi, Omar Salahddine)
-* Code upload a picture feature (Omar Salahddine)
-* Code the feed aspect of the demo (Kevin Ghannoum, Pascal Demerdjian, Omar Salahddine)
-* Code the comments feature (Ahmed Haffoudah, Badr Saidi)
+* Create user app in django with Post model.(Omar Salahddine)
+* Create upload view in django (Pascal Demerdjian)
+* Create feed view in django. (Kevin Ghannoum)
+* Create comment model in django (Ahmed Haffoudah)
+* Create comment view (Badr Saidi)
 
 ### Meeting 3
 
