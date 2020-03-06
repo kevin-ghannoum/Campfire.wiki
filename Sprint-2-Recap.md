@@ -32,7 +32,7 @@ Tasks:
 Date: February 12, 2020 Time: 11:30pm - 5:20pm <br/>
 Location: Hall Building, Concordia - 7th floor <br/>
 Topics: Coordination on code<br/>
-Discussion: Our team coordinated on each member progress <br/>
+Discussion: Our team coordinated on each member's progress and faced challenges <br/>
 
 
 ### Meeting 4
