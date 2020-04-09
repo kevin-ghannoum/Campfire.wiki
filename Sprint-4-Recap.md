@@ -35,7 +35,7 @@ Date: April 6, 2020 Time: 3:00am - 8:00pm <br/>
 Location: Remotely - using Google Hangouts <br/>
 Topics: Implementation of last features and finishing the project <br/>
 Discussion: Our team decided how each of the last features will be implemented and how the application will look like design wise.
-* Implement at least 10 tests on CI Travis (Pascal Demerdjian)
+* Implement at least 10 tests on CI Travis (Pascal Demerdjian, Badr Saidi)
 * Implement the favourite feature (Kevin Ghannoum, Ahmed Haffoudah)
 * Implement the Fire Page: the page containing liked pictures (Omar Salahddine)
 * Give the application a design that suits the campfire theme (Badr Saidi)
